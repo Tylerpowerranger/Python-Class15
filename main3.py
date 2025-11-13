@@ -1,0 +1,7 @@
+#pass keyword
+a=10
+b=20
+if a<b:
+    pass
+else:
+    print("a>b")
